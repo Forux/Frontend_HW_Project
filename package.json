@@ -1,0 +1,14 @@
+{
+  "name": "frontend-hw-project",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test:pw": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "^24.10.1",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0"
+  }
+}

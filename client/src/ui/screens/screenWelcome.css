@@ -1,0 +1,10 @@
+.screen-welcome {
+  width: 100%;
+  text-align: center;
+}
+
+.screen-welcome-line {
+  line-height: 1;
+  font-size: 30px;
+  white-space: pre;
+}

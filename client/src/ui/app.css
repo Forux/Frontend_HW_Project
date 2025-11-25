@@ -1,0 +1,142 @@
+:root {
+  --bg-main: rgb(159, 128, 172);
+  --bg-shell: rgb(241, 239, 230);
+  --bg-screen: rgb(126, 180, 213);
+  --bg-head-atm: rgb(18, 108, 174);
+
+  --bdr-atm-body: rgb(190, 190, 190);
+  --bdr-screen: rgb(225, 225, 214);
+
+  --btn-top: rgb(217, 217, 212);
+  --btn-bot: rgb(155, 155, 155);
+  --btn-inn: rgb(193, 193, 193);
+  --btn-gray-line: rgb(155, 155, 155);
+  --btn-white-line: rgb(255, 255, 255);
+
+  --txt-lite: rgb(255, 255, 255);
+  --txt-err: rgb(255, 77, 77);
+
+  --bdr-screen-width: 10px;
+
+  /* Provided by Google font style */
+  font-family: 'Press Start 2P', system-ui, monospace;
+  line-height: 1;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-main);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 174px 0 0 0;
+}
+
+.atm-frame {
+  flex-grow: 1;
+  position: relative;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.atm-header {
+  width: 856px;
+  height: 304px;
+  background: var(--bg-head-atm);
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.atm-head-image {
+  width: 596px;
+}
+
+.atm-head-graffiti {
+  position: absolute;
+  right: 52px;
+  top: 66px;
+  width: 414px;
+}
+
+.atm-body {
+  flex-grow: 1;
+  position: relative;
+  border-top: 16px solid var(--bdr-atm-body);
+  width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--bg-shell);
+  margin-left: 3px;
+  padding-bottom: 200px;
+}
+
+.brand-row {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  padding-top: 16px;
+  padding-left: 142px;
+}
+
+.screen {
+  position: relative;
+  width: 496px;
+  height: 476px;
+  margin-top: 16px;
+  border: var(--bdr-screen-width) solid var(--bdr-screen);
+  background: var(--bg-screen);
+}
+
+.screen-inner {
+  padding-top: 54px;
+  color: var(--txt-lite);
+  font-family: 'Press Start 2P', system-ui, monospace;
+  font-weight: bold;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.bottom-graffiti {
+  left: 40px;
+  top: 510px;
+  position: absolute;
+  width: 316px;
+}
+
+.bottom-systems {
+  width: 108px;
+  right: 132px;
+  top: 556px;
+  position: absolute;
+}

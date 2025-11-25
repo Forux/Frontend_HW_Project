@@ -1,0 +1,76 @@
+.buttons {
+  position: absolute;
+  top: 182px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.buttons.left {
+  left: -116px;
+  align-items: flex-start;
+}
+
+.buttons.right {
+  right: -116px;
+  align-items: flex-end;
+}
+
+.side-button-wrapper {
+  display: flex;
+  position: relative;
+}
+
+.side-button-wrapper.left {
+  flex-flow: row;
+}
+
+.side-button-wrapper.right {
+  flex-flow: row-reverse;
+}
+
+.side-button-gray-line,
+.side-button-white-line,
+.side-button-invi-line {
+  width: 26px;
+  height: 6px;
+  margin-top: 24px;
+}
+
+.side-button-gray-line {
+  background-color: var(--btn-gray-line);
+}
+
+.side-button-invi-line {
+  background-color: transparent;
+  width: var(--bdr-screen-width);
+}
+
+.side-button-white-line {
+  background-color: var(--btn-white-line);
+}
+
+.side-button {
+  width: 80px;
+  height: 48px;
+  border-left: none;
+  border-right: none;
+  border-top: 4px solid var(--btn-top);
+  border-bottom: 4px solid var(--btn-bot);
+  border-radius: 7px;
+  background-color: var(--btn-inn);
+  cursor: pointer;
+}
+
+.side-button:disabled {
+  cursor: default;
+}
+
+.side-button-label {
+  padding: 18px 6px 0 12px;
+  font-family: 'Press Start 2P', system-ui, monospace;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--txt-lite);
+  white-space: nowrap;
+}

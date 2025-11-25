@@ -1,0 +1,36 @@
+.screen-pin {
+  width: 100%;
+  text-align: center;
+}
+
+.screen-pin-inline-input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.screen-pin-label {
+  color: var(--txt-lite);
+  font-size: 20px;
+  white-space: pre;
+}
+
+.screen-pin-input {
+  width: 160px;
+  border: none;
+  background: transparent;
+  color: var(--txt-lite);
+  font-family: 'Press Start 2P', system-ui, monospace;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  outline: none;
+  letter-spacing: 6px;
+}
+
+.screen-pin-error {
+  color: var(--txt-err);
+  margin-top: 12px;
+  font-size: 20px;
+}

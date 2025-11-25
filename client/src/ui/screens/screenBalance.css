@@ -1,0 +1,10 @@
+.screen-balance {
+  width: 100%;
+  text-align: center;
+}
+
+.screen-balance-line {
+  line-height: 1.5;
+  font-size: 20px;
+  white-space: pre;
+}
